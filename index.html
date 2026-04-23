@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    a img {
+  transition: 0.3s;
+}
+
+a:hover img {
+  transform: scale(1.2);
+} 
+
+    a {
+  color: inherit;
+  text-decoration: none;
+} 
+
+    .feature {
+  text-align: center;
+}
+
+.feature h2 {
+  border-bottom: 1px solid white;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.feature p {
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 10px;
+}
+
+.feature h2,
+.feature p {
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+.feature h2 {
+  border-bottom: 1px solid white;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.feature p {
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  padding-bottom: 10px;
+}
+</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caffe 13</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #111;
+  color: #eee;
+  margin-top: 20px; /* نقص من الفوق */
+
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+}
+
+nav a {
+  color: #eee;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #d4a373;
+}
+
+/* HERO */
+.hero {
+  min-height: 50vh;
+  background: url('img7.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+
+} 
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #d4a373;
+  letter-spacing: 5px;
+  text-align: center;
+  margin: 0;
+  font-weight: 500;
+  opacity: 0.9;
+  transition: 0.3s;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+/* SECTION */
+section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #d4a373;
+  margin-bottom: 20px;
+}
+
+/* ABOUT */
+.about {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  filter: brightness(80%) sepia(30%);
+  transition: 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  filter: brightness(100%) sepia(0%);
+}
+
+/* FEATURE SECTION */
+.feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+}
+
+.feature img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.feature div {
+  flex: 1;
+  text-align: left;
+}
+
+/* CONTACT */
+.contact p {
+  margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+</style>
+
+</head>
+
+</body>
+
+<div class="menu" id="menu">
+  <a href="index.html"></a>
+  <a href="./reviews.html">
+  <a href="#"></a>
+</div>
+
+<nav>
+  <a href="#home">home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">contact</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+  <h1>Caffe 13</h1>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>Our Story</h2>
+  <p class="about">
+    Caffe 13 is a vintage-style café where every corner tells a story.
+    From classic décor to handcrafted coffee, we create a warm space
+    inspired by timeless moments and retro design.
+  </p>
+</section>
+
+<!-- FEATURE -->
+<section class="feature">
+  <div>
+    <h2>Vintage Atmosphere</h2>
+    <p>
+      Step into a cozy retro world filled with warm lights,
+      wooden textures, and classic decorations that make
+      every visit unforgettable.
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+  <img src="img1.jpg">
+  <img src="img2.jpg">
+  <img src="img3.jpg">
+  <img src="img4.jpg">
+  <img src="img5.jpg">
+  <img src="img6.jpg">
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Visit Us</h2>
+  <p>
+  <a href="https://maps.app.goo.gl/8zCgh6f8Xk8GsQuX6" target="_blank">
+    📍 Les Jardins de Hamria, meknes, Morocco
+  </a>
+</p>
+
+<p>
+  📞 <a href="tel:+2120535512138">+212 0535512138</a>
+</p>
+
+<p>
+  📞 
+  <a href="tel:+212601551527">0601-551527</a>
+</p>
+
+<p>
+  <a href="https://www.facebook.com/people/Caf%C3%A9-13/100063694650932/" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="20" style="vertical-align: middle; margin-right: 8px;">
+    Follow us on Facebook
+  </a>
+</p>
+
+<p>
+  🕒 Open Daily: 6:30AM - 12PM
+</p>
+</section>
+
+<footer>
+  <p> © 2026 </p>
+</footer>
+
+</body>
+</html>
+
